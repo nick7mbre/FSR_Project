@@ -24,8 +24,7 @@ From the same PowerShell window, start the demo with seed 42. To do this, do:
 .\.venv-mujoco\Scripts\python.exe .\MuJoCo\view_h4_trot_slope_adaptive.py --seed 42
 ```
 
-This opens the MuJoCo viewer, selects the final controller profile and runs the walking. Each run writes the MP4 video and a timestamped CSV to [MuJoCo/results](MuJoCo/results/). 
-Video recording is enabled by default (--record). To keep the viewer open and save only the CSV, use --no-record. 
+This opens the MuJoCo viewer and runs the adaptive controller on the seed-42 course for 95 seconds of simulated walking. By default, the script saves an MP4 video and a timestamped CSV in MuJoCo/results. To keep the viewer open and save only the CSV, pass --no-record as shown below.
 
 Specify the demo settings explicitly when adding this flag:
 ```powershell
@@ -37,9 +36,7 @@ To generate a random sequence of slopes with the default demo settings, run the 
 
 
 ## 2. Compare adaptive and baseline control
-
-For the baseline trial, use the same terrain, controller profile and duration, and add --no-terrain-adaptation. This keeps the level-ground references active throughout the course.
-The baseline uses level-ground references as the feet move onto the first incline.
+The run in Section 1 is the adaptive trial. To run the baseline on the same course, use the same seed, controller profile and duration, and add --no-terrain-adaptation. The robot then uses level-ground references throughout the course.
 
 ```powershell
 .\.venv-mujoco\Scripts\python.exe .\MuJoCo\view_h4_trot_slope_adaptive.py --terrain random_course --seed 42 --speed-profile finale --end-after 95 --no-terrain-adaptation
@@ -57,8 +54,9 @@ Use the same controller on the 13° ramp to examine the transition from level gr
 ```powershell
 .\.venv-mujoco\Scripts\python.exe .\MuJoCo\view_h4_trot_slope_adaptive.py --terrain paper_ramp --slope-deg 13 --speed-profile finale --end-after 26 --headless
 ```
+With --headless, the simulation runs without a viewer or video recording and saves the trial data to CSV. Remove --headless to watch the robot climb the ramp.
 
-## 4. Check the controller
+## 4. Run the controller tests (optional)
 
 Run the tests from the project root.
 
