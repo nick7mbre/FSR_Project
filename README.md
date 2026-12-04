@@ -1,4 +1,5 @@
-# Unitree A1 — Walking on unknown slopes
+# Map-Independent Adaptive Locomotion for a Quadruped Robot on Unknown Slopes
+
 
 This repository runs a terrain-adaptive trot on a simulated Unitree A1 in MuJoCo. The Python controller estimates the local slope from the last touchdown of each foot and uses that estimate to adjust trunk posture, walking speed and foot placement. Use MuJoCo to run the articulated robot and MATLAB to run the Homework 4 prototype or plot recorded trials.
 
