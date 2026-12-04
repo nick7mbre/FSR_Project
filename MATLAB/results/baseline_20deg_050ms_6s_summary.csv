@@ -1,0 +1,2 @@
+trial_passed,termination_reason,duration_s,slope_deg,forward_displacement_m,final_tangent_speed_m_s,mean_last_second_tangent_speed_m_s,maximum_tangent_speed_m_s,mean_last_second_reference_m_s,mean_last_second_normal_height_m,mean_last_second_alignment_deg,maximum_alignment_deg
+0,"fall criterion at 0.89 s (height 0.099 m, alignment 21.4 deg)",0.890000000000001,20,0.263147592366245,0.505840536148773,0.281238372269954,0.50871821862903,0.799999999999992,0.156413036584053,20.8403458666743,21.6762174890243

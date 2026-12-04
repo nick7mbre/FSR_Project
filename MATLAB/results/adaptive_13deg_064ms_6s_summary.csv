@@ -1,0 +1,2 @@
+trial_passed,termination_reason,duration_s,slope_deg,forward_displacement_m,final_tangent_speed_m_s,mean_last_second_tangent_speed_m_s,maximum_tangent_speed_m_s,mean_last_second_reference_m_s,mean_last_second_normal_height_m,mean_last_second_alignment_deg,maximum_alignment_deg
+1,completed requested duration,5.99999999999992,13,3.48051827772268,0.627869023161342,0.658952449293889,0.731185074927092,0.63976296296297,0.212726885618119,1.71928199637811,12.9999999969384
